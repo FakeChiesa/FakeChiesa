@@ -3,7 +3,7 @@
 Data Science MSc Candidate @ Radboud University  
 Focus: **Representation Learning, Generative Modeling, Time-Series & Deep Learning**
 
-[Email](mailto:giacomoballarin5@gmail.com) • [LinkedIn](https://linkedin.com/in/giacomo-ballarin-22babb367/) • Nijmegen, NL / Italy
+[Email](mailto:giacomoballarin5@gmail.com) • [LinkedIn](https://linkedin.com/in/fakechiesa/) • Nijmegen, NL / Italy
 
 ---
 
