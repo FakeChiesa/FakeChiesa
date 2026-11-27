@@ -39,11 +39,11 @@ I build end-to-end machine learning pipelines bridging complex, uncurated data m
 - **Artifacts:** [Benchmark Implementation & Pipeline Repo →](https://github.com/your-username/hydrological-forecasting-benchmark)
 
 ---
-
+<!--
 ### 3. Open Implementations & Engineering Experiments
 * **[Repository Name 1]:** Lightweight, modular PyTorch implementation of [Technique / Contrastive Loss / Diffusion Block].
 * **[Repository Name 2]:** Benchmark suite evaluating [Model Type] vs standard baselines with reproducible random states.
-
+-->
 ---
 
 ## Education
