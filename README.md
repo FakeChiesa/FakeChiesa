@@ -3,7 +3,7 @@
 Data Science MSc Candidate @ Radboud University  
 Focus: **Representation Learning, Generative Modeling, Time-Series & Deep Learning**
 
-[Email](mailto:giacomoballarin5@gmail.com) • [LinkedIn](https://linkedin.com/in/fakechiesa/) • Nijmegen, NL / Italy
+[Email](mailto:swagfakechiesa@gmail.com) • [LinkedIn](https://linkedin.com/in/fakechiesa/) • [ORCID](https://orcid.org/0009-0005-2077-7698) • Nijmegen, NL / Italy
 
 ---
 
@@ -11,9 +11,9 @@ Focus: **Representation Learning, Generative Modeling, Time-Series & Deep Learni
 
 I build end-to-end machine learning pipelines bridging complex, uncurated data modalities (clickstreams, sequential logs, physical signals) into latent representations and generative outputs. 
 
-* **Languages & Core:** Python (PyTorch, NumPy, pandas, scikit-learn), C++/Rust basics, SQL.
-* **Methods:** Diffusion Models, Latent Space Mapping, Contrastive Representation Learning, Time-Series Forecasting, Deep Generative Models.
-* **Engineering:** Clean pipeline design, deterministic benchmarking, modular PyTorch architectures, Git CI/CD.
+- **Languages & Core:** Python (PyTorch, NumPy, pandas, scikit-learn), C++/Rust basics, SQL.
+- **Methods:** Diffusion Models, Latent Space Mapping, Contrastive Representation Learning, Time-Series Forecasting, Parameter-Efficient Fine-Tuning (LoRA).
+- **Engineering:** Clean pipeline design, deterministic benchmarking, modular PyTorch architectures, Git CI/CD.
 
 ---
 
@@ -27,38 +27,31 @@ I build end-to-end machine learning pipelines bridging complex, uncurated data m
   2. *Latent Manifold Alignment:* Projecting sparse behavioral signals into a continuous shared latent space.
   3. *Conditioned Generation:* Conditioning generative diffusion backbones on learned user representations.
   4. *Validation:* Automated CLIP-score semantic alignment benchmarking alongside qualitative review.
-- **Artifacts:** [Architecture & Modular Re-implementation Repo →](https://github.com/your-username/b2i-generative-pipeline-demo) *(Synthetic data demo provided; production weights/data omitted under NDA)*.
+- **Status:** Completed M.Sc. thesis *(production weights and proprietary data withheld under NDA; anonymized summary/code available upon request)*.
 
 ---
 
 ### 2. Large-Scale Hydrological River Flow Forecasting (Research Internship)
 *Academic Research Internship | PyTorch, Deep Learning, Time-Series*
 - **Problem:** Long-horizon river discharge forecasting under varying climate and meteorological signals.
-- **Pipeline:** Implemented and benchmarked sequence-to-sequence neural architectures and baseline time-series models against real-world hydrological monitoring stations.
+- **Pipeline:** Implemented and benchmarked sequence-to-sequence neural architectures and foundation/time-series models against real-world hydrological monitoring stations.
 - **Key Outcome:** Evaluated multi-step predictive stability, error accumulation dynamics, and peak discharge behavior across historical multi-year records.
-- **Artifacts:** [Benchmark Implementation & Pipeline Repo →](https://github.com/your-username/hydrological-forecasting-benchmark)
+- **Artifacts:** [Preprint (Zenodo DOI: 10.5281/zenodo.24760146)](https://doi.org/10.5281/zenodo.24760146) • [Code Archive (Zenodo DOI: 10.5281/zenodo.24759733)](https://doi.org/10.5281/zenodo.24759733) • [GitHub Repository](https://github.com/FakeChiesa/hydrological-forecasting-benchmark)
 
 ---
-<!--
-### 3. Open Implementations & Engineering Experiments
-* **[Repository Name 1]:** Lightweight, modular PyTorch implementation of [Technique / Contrastive Loss / Diffusion Block].
-* **[Repository Name 2]:** Benchmark suite evaluating [Model Type] vs standard baselines with reproducible random states.
--->
+
+### 3. Zero-Shot Domain Adaptation for Climate Fact Verification
+*Radboud University — Information Retrieval Research Project | PyTorch, LoRA/PEFT, Unsloth*
+- **Problem:** Evaluating whether parameter-efficient fine-tuning (LoRA) on general fact-checking claims (FEVER) transfers zero-shot to domain-specific climate claims (CLIMATE-FEVER).
+- **Pipeline:** Fine-tuned and evaluated Llama 3.1 (8B) and Qwen 2.5 (0.5B) on FEVER (`145k` claims) and benchmarked out-of-domain generalization across `1,535` real-world climate claims.
+- **Key Outcome:** Demonstrated substantial zero-shot domain transfer gains from general fact-verification fine-tuning over base instruction-tuned checkpoints.
+- **Artifacts:** [Technical Report (Zenodo DOI: 10.5281/zenodo.25110691)](https://doi.org/10.5281/zenodo.25110691) • [GitHub Repository](https://github.com/NicoSanse/Information-Retrieval)
+
 ---
 
 ## Education
 
-* **M.Sc. in Data Science**, Radboud University (Netherlands) — *2024 - Expected: 2026*
-  * Grade Average: ~7.5+ / 10
-* **B.Sc. in Artificial Intelligence and Data Analysis**, Università degli studi di Trieste (Italy) — *2021 - 2024*
-  * Final Grade: 98 / 110
-<!--
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **M.Sc. in Data Science**, Radboud University (Netherlands) — *2024 – Expected: 2026*
+  - Grade Average: ~7.5+ / 10
+- **B.Sc. in Artificial Intelligence and Data Analysis**, Università degli Studi di Trieste (Italy) — *2021 – 2024*
+  - Final Grade: 98 / 110
